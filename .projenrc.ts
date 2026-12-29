@@ -16,7 +16,7 @@ const project = new Project({
     keywords: ['eslint', 'husky', 'lint-staged', 'prettier'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '26.15.0',
+    minNodeVersion: '26.15.1',
     peerDependencyOptions: {
       pinnedDevDependency: false,
     },
